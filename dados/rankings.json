@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-11-28T21:25:37-03:00",
+  "atualizado": "2026-11-28T21:35:41-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
       "guilda": "IMPERIUM",
-      "valor": 2297
+      "valor": 2298
     },
     {
       "nome": "Evandrort",
@@ -34,7 +34,7 @@
     {
       "nome": "XIII_Thanatos",
       "guilda": null,
-      "valor": 703
+      "valor": 704
     },
     {
       "nome": "Guaresi",
