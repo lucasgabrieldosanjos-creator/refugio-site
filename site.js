@@ -1,6 +1,8 @@
 (() => {
 /* o Fórum agora tem página própria */
 document.querySelectorAll("a[data-embreve]").forEach(a=>{ if(a.textContent.trim() === "Fórum"){ a.href = "#forum"; a.removeAttribute("data-embreve"); } });
+/* link para a página de Novidades no menu do topo, logo depois do Fórum */
+(function(){ const ul = document.getElementById("links"); if(!ul || ul.querySelector('a[href="#novidades"]')) return; const f = ul.querySelector('a[href="#forum"]'); const li = document.createElement("li"); li.innerHTML = '<a href="#novidades">Novidades</a>'; if(f) f.parentElement.after(li); else ul.appendChild(li); })();
 
 /* Votar: reorganiza a seção (arte ao lado do título; sites e bônus lado a lado) */
 (function arrumarVotar(){
@@ -116,7 +118,7 @@ const REDES = {
 document.querySelectorAll("[data-svg]").forEach(el=>{ el.outerHTML = REDES[el.dataset.svg]; });
 
 /* ---------- Navegação ---------- */
-function visaoDe(h){ return h === "#equipe" ? "equipe" : h === "#rankup" ? "rankup" : (h === "#wiki" || h.startsWith("#wiki/")) ? "wiki" : h === "#forum" ? "forum" : h === "#vips" ? "loja" : (h === "#regras" || h.startsWith("#regra-")) ? "regras" : (h === "#guia-guildas" || h.startsWith("#gd-")) ? "guia" : "home"; }
+function visaoDe(h){ return (h === "#novidades" || h.startsWith("#novidades/")) ? "novidades" : h === "#equipe" ? "equipe" : h === "#rankup" ? "rankup" : (h === "#wiki" || h.startsWith("#wiki/")) ? "wiki" : h === "#forum" ? "forum" : h === "#vips" ? "loja" : (h === "#regras" || h.startsWith("#regra-")) ? "regras" : (h === "#guia-guildas" || h.startsWith("#gd-")) ? "guia" : "home"; }
 const nav = document.getElementById("nav"), hero = document.getElementById("inicio"), heroImg = document.getElementById("heroImg");
 const secoes = ["inicio","guildas","rankings","votar","wiki","loja"].map(id=>document.getElementById(id));
 const linksNav = [...document.querySelectorAll("#links a")];
@@ -1670,12 +1672,114 @@ function desenharForum(){
 }
 
 /* ================= Rotas: início e loja ================= */
-const viewRankup = criarRankup(), viewWiki = criarWiki(), viewForum = criarForum(), viewHome = document.getElementById("viewHome"), viewLoja = document.getElementById("viewLoja"), viewRegras = document.getElementById("viewRegras"), viewGuia = document.getElementById("viewGuia"), viewEquipe = criarEquipe();
+/* ================= Novidades: novidades/indice.json + novidades/<slug>.md ================= */
+const NOV_BASE = CONFIG.wiki.base.replace(/\/wiki\/$/, "/novidades/");
+const NOV_TIPOS = {atualizacao:{nome:"Atualização", cor:"#7B4DFF"}, comunidade:{nome:"Comunidade", cor:"#1FA37A"}, evento:{nome:"Evento", cor:"#E0A100"}, aviso:{nome:"Aviso", cor:"#E5484D"}};
+let NOV_INDICE = null, novAberta = null;
+function carregarNovidades(){ if(!NOV_INDICE) NOV_INDICE = fetch(NOV_BASE + "indice.json", {cache:"no-cache"}).then(r=>r.ok ? r.json() : Promise.reject()).then(J=>{ J.posts = (J.posts || []).filter(p=>!p.rascunho && /^[a-z0-9-]+$/.test(p.slug || "")).sort((a,b)=>String(b.data).localeCompare(String(a.data))); return J; }).catch(e=>{ NOV_INDICE = null; throw e; }); return NOV_INDICE; }
+function novData(d, longo){ const dt = /^\d{4}-\d{2}-\d{2}$/.test(d || "") ? new Date(d + "T12:00:00") : null; if(!dt) return ""; return longo ? dt.toLocaleDateString("pt-BR", {day:"numeric", month:"long", year:"numeric"}) : dt.toLocaleDateString("pt-BR", {day:"2-digit", month:"short"}).replace(".", ""); }
+function novTipo(p){ return NOV_TIPOS[p.tipo] || NOV_TIPOS.atualizacao; }
+function criarNovidades(){
+  document.head.insertAdjacentHTML("beforeend", `<style id="rf-novidades-css">
+.nv-topo::before{background-image:url(https://cdn.jsdelivr.net/gh/lucasgabrieldosanjos-creator/refugio-site@main/img/hero.webp);background-position:center 60%}
+.nv-lista{list-style:none;margin:0;padding:0;display:grid;gap:0;max-width:880px}
+.nv-item{display:grid;grid-template-columns:96px 1fr;gap:28px;position:relative}
+.nv-item::before{content:"";position:absolute;left:111px;top:0;bottom:0;width:2px;background:var(--linha)}
+.nv-item:first-child::before{top:30px}.nv-item:last-child::before{bottom:calc(100% - 30px)}
+.nv-data{padding-top:20px;text-align:right;font:700 15px/1.2 var(--display);color:var(--tinta)}
+.nv-data small{display:block;margin-top:4px;font:500 13px var(--corpo);color:var(--tinta-2)}
+.nv-card{position:relative;display:block;margin:0 0 22px 18px;padding:22px 24px;background:#fff;border:1px solid var(--linha);border-radius:16px;text-decoration:none;color:inherit;transition:border-color .2s,box-shadow .2s}
+.nv-card::before{content:"";position:absolute;left:-29px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--fundo, #F6F4FB)}
+.nv-card:hover{border-color:#cfc6e6;box-shadow:0 12px 28px -16px rgba(28,21,53,.35)}
+.nv-card:focus-visible{outline:3px solid var(--violeta);outline-offset:2px}
+.nv-tipo{display:inline-block;padding:4px 9px;border-radius:6px;font:700 12px/1 var(--corpo);color:#fff;background:var(--c)}
+.nv-card h2{font:700 clamp(19px,2vw,23px)/1.25 var(--display);margin:12px 0 8px;color:var(--tinta)}
+.nv-card p{margin:0;color:var(--tinta-2);font-size:16px;line-height:1.55}
+.nv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.nv-chip{font:600 12px/1 var(--corpo);color:var(--violeta-texto);background:#EFE9FF;border-radius:6px;padding:5px 8px}
+.nv-ler{display:inline-block;margin-top:14px;font:700 14px var(--corpo);color:var(--violeta-texto)}
+.nv-vazio{padding:56px 24px;text-align:center;background:#fff;border:1px dashed var(--linha);border-radius:16px;color:var(--tinta-2);max-width:880px}
+.nv-post{max-width:760px}
+.nv-voltar{display:inline-block;margin-bottom:22px;font:600 15px var(--corpo);color:var(--violeta-texto);text-decoration:none}
+.nv-voltar:hover{text-decoration:underline}
+.nv-cab{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px;color:var(--tinta-2);font-size:15px}
+.nv-post h1{font:700 clamp(28px,3.6vw,42px)/1.1 var(--display);margin:6px 0 22px;color:var(--tinta)}
+.nv-post .wk-art h3{margin-top:30px}
+.nv-pe{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:48px;padding-top:24px;border-top:1px solid var(--linha)}
+.nv-pe a{display:block;padding:14px 16px;border:1px solid var(--linha);border-radius:12px;background:#fff;text-decoration:none;color:var(--tinta)}
+.nv-pe a:hover{border-color:#cfc6e6}
+.nv-pe small{display:block;color:var(--tinta-2);font-size:13px;margin-bottom:4px}
+.nv-pe b{font:700 16px/1.3 var(--display)}
+.nv-pe .prox{text-align:right;grid-column:2}
+.nv-faixa{display:flex;align-items:center;gap:14px;flex-wrap:wrap;max-width:880px;margin:0 auto;padding:12px 16px 12px 12px;border-radius:14px;background:#fff;border:1px solid var(--linha);text-decoration:none;color:var(--tinta);box-shadow:0 12px 30px -20px rgba(28,21,53,.4)}
+.nv-faixa:hover{border-color:#cfc6e6}
+.nv-faixa b{font:700 16px/1.3 var(--display)}
+.nv-faixa span.nv-fd{color:var(--tinta-2);font-size:14px}
+.nv-faixa .nv-ler{margin:0 0 0 auto}
+.nv-faixa-box{padding:26px 0 0}
+@media (max-width:700px){.nv-item{grid-template-columns:1fr;gap:0}.nv-item::before{display:none}.nv-data{text-align:left;padding:0 0 8px}.nv-data small{display:inline;margin-left:6px}.nv-card{margin-left:0}.nv-card::before{display:none}.nv-pe{grid-template-columns:1fr}.nv-pe .prox{grid-column:auto;text-align:left}}
+</style>`);
+  const v = document.createElement("main"); v.id = "viewNovidades"; v.hidden = true;
+  v.innerHTML = `
+  <section class="rg-topo nv-topo">
+    <div class="wrap"><h1>Novidades</h1><p>Atualizações do servidor, dos mods próprios e da comunidade, da mais nova para a mais antiga.</p></div>
+    <div class="hero-borda" aria-hidden="true"></div>
+  </section>
+  <section class="secao" style="padding-top:56px"><div class="wrap" id="nvCorpo"></div></section>`;
+  const ref = document.getElementById("viewEquipe") || document.getElementById("viewHome");
+  ref.after(v);
+  faixaNovidades();
+  return v;
+}
+function cartaoNovidade(p){
+  const t = novTipo(p), dt = /^\d{4}-\d{2}-\d{2}$/.test(p.data || "") ? new Date(p.data + "T12:00:00") : null;
+  return `<li class="nv-item"><div class="nv-data">${dt ? esc(novData(p.data)) + `<small>${dt.getFullYear()}</small>` : ""}</div>
+    <a class="nv-card" href="#novidades/${esc(p.slug)}" style="--c:${t.cor}"><span class="nv-tipo">${esc(t.nome)}</span><h2>${esc(p.titulo)}</h2>${p.resumo ? `<p>${esc(p.resumo)}</p>` : ""}${(p.tags || []).length ? `<div class="nv-chips">${p.tags.map(x=>`<span class="nv-chip">${esc(x)}</span>`).join("")}</div>` : ""}<span class="nv-ler">Ler a atualização</span></a></li>`;
+}
+function abrirNovidade(slug){
+  slug = (slug || "").replace(/[^a-z0-9-]/g, "");
+  if(slug === novAberta && document.getElementById("nvCorpo").childElementCount) return; novAberta = slug;
+  const corpo = document.getElementById("nvCorpo"); scrollTo({top:0, behavior:"instant"});
+  corpo.innerHTML = '<p class="wk-carregando">Carregando novidades…</p>';
+  carregarNovidades().then(J=>{
+    if(novAberta !== slug) return;
+    const posts = J.posts;
+    if(!slug){
+      document.title = "Novidades · O Refúgio";
+      corpo.innerHTML = posts.length ? `<ol class="nv-lista">${posts.map(cartaoNovidade).join("")}</ol>` : '<div class="nv-vazio">Nenhuma novidade publicada ainda. Acompanhe também o canal de atualizações no Discord.</div>';
+      return;
+    }
+    const i = posts.findIndex(p=>p.slug === slug), p = posts[i];
+    if(!p){ corpo.innerHTML = '<div class="nv-vazio">Essa novidade não existe ou mudou de endereço. <a href="#novidades">Ver todas as novidades</a>.</div>'; return; }
+    document.title = `${p.titulo} · Novidades do Refúgio`;
+    return fetch(NOV_BASE + p.slug + ".md", {cache:"no-cache"}).then(r=>r.ok ? r.text() : Promise.reject()).then(txt=>{
+      if(novAberta !== slug) return;
+      const t = novTipo(p), nova = posts[i - 1], velha = posts[i + 1];
+      corpo.innerHTML = `<article class="nv-post"><a class="nv-voltar" href="#novidades">← Todas as novidades</a>
+        <div class="nv-cab"><span class="nv-tipo" style="--c:${t.cor}">${esc(t.nome)}</span><span>${esc(novData(p.data, true))}</span></div>
+        <h1>${esc(p.titulo)}</h1><div class="wk-art">${md(txt).html}</div>
+        <nav class="nv-pe" aria-label="Outras novidades">${velha ? `<a href="#novidades/${esc(velha.slug)}"><small>Anterior</small><b>${esc(velha.titulo)}</b></a>` : ""}${nova ? `<a class="prox" href="#novidades/${esc(nova.slug)}"><small>Mais recente</small><b>${esc(nova.titulo)}</b></a>` : ""}</nav></article>`;
+      ligarCabecas(corpo); montarReceitas(corpo);
+    });
+  }).catch(()=>{ corpo.innerHTML = '<div class="nv-vazio">Não deu para carregar as novidades agora. Tente de novo em instantes.</div>'; });
+}
+/* faixa "Novidade" logo abaixo do topo da página inicial, para posts dos últimos 15 dias */
+function faixaNovidades(){
+  carregarNovidades().then(J=>{
+    const p = J.posts[0]; if(!p || !/^\d{4}-\d{2}-\d{2}$/.test(p.data || "")) return;
+    if((Date.now() - new Date(p.data + "T12:00:00")) / 864e5 > 15) return;
+    const hero = document.getElementById("inicio"); if(!hero || document.getElementById("nvFaixa")) return;
+    const t = novTipo(p), box = document.createElement("div"); box.className = "wrap nv-faixa-box"; box.id = "nvFaixa";
+    box.innerHTML = `<a class="nv-faixa" href="#novidades/${esc(p.slug)}"><span class="nv-tipo" style="--c:${t.cor}">Novidade</span><b>${esc(p.titulo)}</b><span class="nv-fd">${esc(novData(p.data, true))}</span><span class="nv-ler">Ler</span></a>`;
+    hero.after(box);
+  }).catch(()=>{});
+}
+const viewRankup = criarRankup(), viewWiki = criarWiki(), viewForum = criarForum(), viewHome = document.getElementById("viewHome"), viewLoja = document.getElementById("viewLoja"), viewRegras = document.getElementById("viewRegras"), viewGuia = document.getElementById("viewGuia"), viewEquipe = criarEquipe(), viewNovidades = criarNovidades();
 let visaoAtual = null;
 function rota(){
   const v = visaoDe(location.hash), mudou = v !== visaoAtual;
   visaoAtual = v;
-  viewHome.hidden = v !== "home"; viewEquipe.hidden = v !== "equipe"; if(v === "equipe" && mudou) scrollTo({top:0, behavior:"instant"}); viewRankup.hidden = v !== "rankup"; if(v === "rankup" && mudou) scrollTo({top:0, behavior:"instant"}); viewWiki.hidden = v !== "wiki"; if(v === "wiki") abrirArtigo(location.hash.slice(6)); viewForum.hidden = v !== "forum"; if(v === "forum"){ carregarForum(); if(mudou) scrollTo({top:0, behavior:"instant"}); } viewLoja.hidden = v !== "loja"; viewRegras.hidden = v !== "regras"; viewGuia.hidden = v !== "guia";
+  viewHome.hidden = v !== "home"; viewNovidades.hidden = v !== "novidades"; if(v === "novidades") abrirNovidade(location.hash.slice(11)); viewEquipe.hidden = v !== "equipe"; if(v === "equipe" && mudou) scrollTo({top:0, behavior:"instant"}); viewRankup.hidden = v !== "rankup"; if(v === "rankup" && mudou) scrollTo({top:0, behavior:"instant"}); viewWiki.hidden = v !== "wiki"; if(v === "wiki") abrirArtigo(location.hash.slice(6)); viewForum.hidden = v !== "forum"; if(v === "forum"){ carregarForum(); if(mudou) scrollTo({top:0, behavior:"instant"}); } viewLoja.hidden = v !== "loja"; viewRegras.hidden = v !== "regras"; viewGuia.hidden = v !== "guia";
   if(v === "loja"){ if(mudou) scrollTo(0,0); }
   else if(v === "regras"){
     const alvo = location.hash.startsWith("#regra-") ? document.getElementById(location.hash.slice(1)) : null;
@@ -1687,7 +1791,7 @@ function rota(){
     if(alvo) requestAnimationFrame(()=>alvo.scrollIntoView({block:"start", behavior: mudou ? "instant" : (reduz ? "auto" : "smooth")})); else if(mudou) scrollTo({top:0, behavior:"instant"});
     indiceGuia();
   }
-  else if(v === "wiki" || v === "forum" || v === "rankup" || v === "equipe"){ /* cada página cuida da própria rolagem */ }
+  else if(v === "wiki" || v === "forum" || v === "rankup" || v === "equipe" || v === "novidades"){ /* cada página cuida da própria rolagem */ }
   else if(mudou && location.hash){ const alvo = document.querySelector(location.hash); if(alvo) alvo.scrollIntoView(); }
   aoRolar();
 }

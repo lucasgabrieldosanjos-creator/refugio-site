@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "slug": "2026-11-25-mods-proprios",
+      "titulo": "Atualização dos mods próprios",
+      "data": "2026-11-25",
+      "tipo": "atualizacao",
+      "resumo": "Revanche do Guardião do Caos, renomear guilda, renomear itens, correção da badge Wiki e otimizações de desempenho.",
+      "tags": ["FonoDraconic 1.1.0", "FonoGuildas 1.22", "FonoSuite Core 1.62", "FonoBot", "FonoAjustes"]
+    },
+    {
+      "slug": "2026-11-20-procuraritem",
+      "titulo": "Novo comando /procuraritem",
+      "data": "2026-11-20",
+      "tipo": "atualizacao",
+      "resumo": "Ache as lojas que vendem ou compram qualquer item, com sugestões pelo TAB.",
+      "tags": ["Lojas"]
+    },
+    {
+      "slug": "2026-11-19-primeira-wiki-de-jogador",
+      "titulo": "A primeira página da Wiki escrita por um jogador",
+      "data": "2026-11-19",
+      "tipo": "comunidade",
+      "resumo": "O CoohCooh escreveu o guia completo do Occultism, com todos os craftings.",
+      "tags": ["Wiki", "Occultism"]
+    }
+  ]
+}
