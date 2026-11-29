@@ -1,20 +1,47 @@
 {
   "posts": [
     {
-      "slug": "2026-11-25-mods-proprios",
-      "titulo": "Atualização dos mods próprios",
-      "data": "2026-11-25",
+      "slug": "2026-11-28-mestres-e-aprendizes",
+      "titulo": "Mestres e Aprendizes, /perfil e salários acumulativos",
+      "data": "2026-11-28",
       "tipo": "atualizacao",
-      "resumo": "Revanche do Guardião do Caos, renomear guilda, renomear itens, correção da badge Wiki e otimizações de desempenho.",
-      "tags": ["FonoDraconic 1.1.0", "FonoGuildas 1.22", "FonoSuite Core 1.62", "FonoBot", "FonoAjustes"]
+      "resumo": "Novo sistema de mentoria com Cash para os dois, perfil dos jogadores, salários VIP somados e restauração completa das Ilhas do Caos.",
+      "tags": [
+        "FonoSuite Core 1.71",
+        "FonoSalary",
+        "FonoRankUP",
+        "FonoDraconic 1.2.0",
+        "Crates"
+      ]
     },
     {
-      "slug": "2026-11-20-procuraritem",
-      "titulo": "Novo comando /procuraritem",
+      "slug": "2026-11-22-mods-proprios",
+      "titulo": "Revanche do Guardião, renomear guilda e itens",
+      "data": "2026-11-22",
+      "tipo": "atualizacao",
+      "resumo": "Revanche do Guardião do Caos, renomear guilda, renomear itens, correção da badge Wiki e otimizações de desempenho.",
+      "tags": [
+        "FonoDraconic 1.1.0",
+        "FonoGuildas 1.22",
+        "FonoSuite Core 1.62",
+        "FonoBot",
+        "FonoAjustes"
+      ]
+    },
+    {
+      "slug": "2026-11-20-mods-proprios-rank-geral",
+      "titulo": "Rank Geral, /procuraritem e mais",
       "data": "2026-11-20",
       "tipo": "atualizacao",
-      "resumo": "Ache as lojas que vendem ou compram qualquer item, com sugestões pelo TAB.",
-      "tags": ["Lojas"]
+      "resumo": "Chegou o Rank Geral do Refúgio, a busca de itens nas lojas e o histórico dos Colossos.",
+      "tags": [
+        "Rank Geral",
+        "FonoShop 1.10",
+        "FonoGuildas 1.19",
+        "FonoCommunity 1.24",
+        "FonoSuite Core 1.58",
+        "FonoRelicsGuard"
+      ]
     },
     {
       "slug": "2026-11-19-primeira-wiki-de-jogador",
@@ -22,7 +49,407 @@
       "data": "2026-11-19",
       "tipo": "comunidade",
       "resumo": "O CoohCooh escreveu o guia completo do Occultism, com todos os craftings.",
-      "tags": ["Wiki", "Occultism"]
+      "tags": [
+        "Wiki",
+        "Occultism"
+      ]
+    },
+    {
+      "slug": "2026-11-18-atm10-8-6",
+      "titulo": "ATM10 8.6",
+      "data": "2026-11-18",
+      "tipo": "atualizacao",
+      "resumo": "Mais de 40 mods atualizados, correções nas quests e a versão 8.6 obrigatória.",
+      "tags": [
+        "Modpack 8.6"
+      ]
+    },
+    {
+      "slug": "2026-11-08-site-novo",
+      "titulo": "O novo site do Refúgio está no ar",
+      "data": "2026-11-08",
+      "tipo": "comunidade",
+      "resumo": "Wiki completa, rankings ao vivo, votação, guias e a loja nova, tudo num só lugar.",
+      "tags": [
+        "Site"
+      ]
+    },
+    {
+      "slug": "2026-11-07-atm10-8-5",
+      "titulo": "ATM10 8.5 e dimensões renovadas",
+      "data": "2026-11-07",
+      "tipo": "atualizacao",
+      "resumo": "Versão 8.5 com reset do Nether e do End, /gerente nas lojas, /tempo vip, /cor2 e os bosses das guildas.",
+      "tags": [
+        "Modpack 8.5",
+        "Lojas",
+        "Guildas"
+      ]
+    },
+    {
+      "slug": "2026-10-29-guildas-tutorial",
+      "titulo": "Tutorial das Guildas e correções",
+      "data": "2026-10-29",
+      "tipo": "atualizacao",
+      "resumo": "O guia completo das Guildas, missões organizadas por mod e correções nos painéis e no portal das guildas.",
+      "tags": [
+        "Guildas",
+        "Missões"
+      ]
+    },
+    {
+      "slug": "2026-10-25-atm10-8-3",
+      "titulo": "ATM10 8.3: chat interativo, guildas e muito mais",
+      "data": "2026-10-25",
+      "tipo": "atualizacao",
+      "resumo": "Atualização sem reset, chat com [item] e menções, perfil no chat, /luz, novos tickets e o sistema de Guildas.",
+      "tags": [
+        "Modpack 8.3",
+        "Chat",
+        "Guildas",
+        "Tickets"
+      ]
+    },
+    {
+      "slug": "2026-09-20-13-mixins",
+      "titulo": "13 otimizações novas de desempenho",
+      "data": "2026-09-20",
+      "tipo": "atualizacao",
+      "resumo": "Treze ajustes internos que reduzem os conflitos de dados do servidor, sem mudar a jogabilidade.",
+      "tags": [
+        "Desempenho"
+      ]
+    },
+    {
+      "slug": "2026-09-03-atm10-8-1",
+      "titulo": "ATM10 8.1 e reset do Nether e do End",
+      "data": "2026-09-03",
+      "tipo": "atualizacao",
+      "resumo": "Versão 8.1 obrigatória, 8 mods novos (como o Ad Astra), 77 atualizados e dimensões renovadas.",
+      "tags": [
+        "Modpack 8.1",
+        "Nether",
+        "The End"
+      ]
+    },
+    {
+      "slug": "2026-08-29-itens-liberados-kits-diarios",
+      "titulo": "Itens do AE2 liberados e kits diários renovados",
+      "data": "2026-08-29",
+      "tipo": "atualizacao",
+      "resumo": "Annihilation e Formation Planes liberados com limite de 30, e kits diários dos VIPs Tech atualizados.",
+      "tags": [
+        "AE2",
+        "Itens banidos",
+        "Kits"
+      ]
+    },
+    {
+      "slug": "2026-08-20-missoes-e-8-0",
+      "titulo": "Modpack 8.0 e as novas Missões",
+      "data": "2026-08-20",
+      "tipo": "atualizacao",
+      "resumo": "Mais de 200 conquistas e missões novas, com bosses, badges e recompensas melhores.",
+      "tags": [
+        "Modpack 8.0",
+        "Missões"
+      ]
+    },
+    {
+      "slug": "2026-08-09-vips-reformulados",
+      "titulo": "A nova era dos VIPs",
+      "data": "2026-08-09",
+      "tipo": "atualizacao",
+      "resumo": "Novos nomes, kits refeitos, kits diários, mais claims e o ATM Major como topo da progressão.",
+      "tags": [
+        "VIPs",
+        "Kits",
+        "Claims"
+      ]
+    },
+    {
+      "slug": "2026-08-08-novas-crates",
+      "titulo": "Novo sistema de Crates",
+      "data": "2026-08-08",
+      "tipo": "atualizacao",
+      "resumo": "Crates refeitas do zero: animações, chances reais, crates de mods e a Forja de Chaves.",
+      "tags": [
+        "Crates",
+        "Votos"
+      ]
+    },
+    {
+      "slug": "2026-08-08-end-dragao",
+      "titulo": "Ender Dragon corrigido e reset do End",
+      "data": "2026-08-08",
+      "tipo": "atualizacao",
+      "resumo": "O renascimento do Ender Dragon com cristais voltou a funcionar, e o End teve reset agendado.",
+      "tags": [
+        "The End"
+      ]
+    },
+    {
+      "slug": "2026-08-05-versao-7-3",
+      "titulo": "Versão 7.3 e os 8 meses do Refúgio",
+      "data": "2026-08-05",
+      "tipo": "atualizacao",
+      "resumo": "Servidor na versão 7.3, com previsões para agosto: kits VIP novos, guildas e venda de gases.",
+      "tags": [
+        "Modpack 7.3",
+        "Aniversário"
+      ]
+    },
+    {
+      "slug": "2026-07-19-seguranca",
+      "titulo": "Correção de segurança aplicada",
+      "data": "2026-07-19",
+      "tipo": "aviso",
+      "resumo": "Corrigidas duas falhas críticas que podiam ser exploradas por clientes modificados.",
+      "tags": [
+        "Segurança"
+      ]
+    },
+    {
+      "slug": "2026-07-02-rankup-votos-contratos",
+      "titulo": "Rank-up mais claro, votos corrigidos e contratos a caminho",
+      "data": "2026-07-02",
+      "tipo": "atualizacao",
+      "resumo": "Itens do /rankup com nome em português e inglês, chaves de voto offline corrigidas e prévia do sistema de contratos.",
+      "tags": [
+        "Rank-up",
+        "Votos",
+        "Discord"
+      ]
+    },
+    {
+      "slug": "2026-06-06-vip-construtor",
+      "titulo": "Novo VIP Construtor, anti-AFK e /fly",
+      "data": "2026-06-06",
+      "tipo": "atualizacao",
+      "resumo": "Chegou o VIP Construtor, com SchematicCannon exclusivo; anti-AFK e limite de 30 jogadores em teste.",
+      "tags": [
+        "VIP Construtor",
+        "AFK",
+        "Fly"
+      ]
+    },
+    {
+      "slug": "2026-05-08-matriz-1-2",
+      "titulo": "Matriz 1.2: cores no chat, TAB novo e mais segurança",
+      "data": "2026-05-08",
+      "tipo": "atualizacao",
+      "resumo": "Cor fixa nas mensagens com /cor, TAB ordenado por cargo, proteção contra exploits de armazenamento e spawners mais leves.",
+      "tags": [
+        "Matriz 1.2",
+        "Chat",
+        "TAB",
+        "Desempenho"
+      ]
+    },
+    {
+      "slug": "2026-05-06-matriz-1-1",
+      "titulo": "Matriz 1.1: correções e ajustes internos",
+      "data": "2026-05-06",
+      "tipo": "atualizacao",
+      "resumo": "Dupe das quests corrigido, Curios mais rígidos, terminais wireless estáveis e /fluidos no /menu.",
+      "tags": [
+        "Matriz 1.1",
+        "Quests",
+        "Curios",
+        "AE2"
+      ]
+    },
+    {
+      "slug": "2026-05-01-matriz-1-0",
+      "titulo": "Matriz 1.0: a nova fase de otimização",
+      "data": "2026-05-01",
+      "tipo": "atualizacao",
+      "resumo": "A primeira grande atualização focada em desempenho, estabilidade, Rank-up mais claro e novos serviços na Loja de Cash.",
+      "tags": [
+        "Matriz 1.0",
+        "Desempenho",
+        "Rank-up",
+        "Cash"
+      ]
+    },
+    {
+      "slug": "2026-04-24-acesso-e-dupes",
+      "titulo": "Acesso ao servidor corrigido e 16 dupes a menos",
+      "data": "2026-04-24",
+      "tipo": "atualizacao",
+      "resumo": "Corrigido o freeze de comandos e o problema de acesso, além de 16 formas de dupe.",
+      "tags": [
+        "Correção",
+        "Itens banidos"
+      ]
+    },
+    {
+      "slug": "2026-04-10-versao-6-6",
+      "titulo": "Servidor na versão 6.6",
+      "data": "2026-04-10",
+      "tipo": "atualizacao",
+      "resumo": "Modpack atualizado para a versão 6.6, com NeoForge 21.1.224.",
+      "tags": [
+        "Modpack 6.6"
+      ]
+    },
+    {
+      "slug": "2026-03-12-desempenho-marco",
+      "titulo": "Ajustes de desempenho e correções",
+      "data": "2026-03-12",
+      "tipo": "atualizacao",
+      "resumo": "Compatibilidade do scoreboard e do Rank-up, ajustes no AE e no Pipez, nerf dos spawners e correção de dupes.",
+      "tags": [
+        "Desempenho",
+        "Correção"
+      ]
+    },
+    {
+      "slug": "2026-03-07-adeus-beta",
+      "titulo": "Adeus, beta testing!",
+      "data": "2026-03-07",
+      "tipo": "atualizacao",
+      "resumo": "Modpack 6.1, venda de fluidos, o sistema exclusivo de Rank-up, chat novo e salário para todos.",
+      "tags": [
+        "Modpack 6.1",
+        "Rank-up",
+        "Fluidos",
+        "Salário"
+      ]
+    },
+    {
+      "slug": "2026-02-27-venda-de-fluidos-em-breve",
+      "titulo": "Em breve: venda de fluidos",
+      "data": "2026-02-27",
+      "tipo": "evento",
+      "resumo": "Um sistema exclusivo de venda de fluidos está chegando.",
+      "tags": [
+        "Fluidos"
+      ]
+    },
+    {
+      "slug": "2026-02-06-desempenho-fly",
+      "titulo": "Fly corrigido e melhorias de desempenho",
+      "data": "2026-02-06",
+      "tipo": "atualizacao",
+      "resumo": "Itens que dão voo voltaram a funcionar, e corrigimos erros de pacotes e desconexões.",
+      "tags": [
+        "Desempenho",
+        "Correção"
+      ]
+    },
+    {
+      "slug": "2026-01-24-expulsion-pylon",
+      "titulo": "Expulsion Pylon liberado para proteger bases",
+      "data": "2026-01-24",
+      "tipo": "atualizacao",
+      "resumo": "Um Expulsion Pylon por jogador, para manter a base segura contra invasões.",
+      "tags": [
+        "Pylons",
+        "Proteção"
+      ]
+    },
+    {
+      "slug": "2026-01-24-mechanical-drill",
+      "titulo": "Mechanical Drill só na dimensão Mining",
+      "data": "2026-01-24",
+      "tipo": "aviso",
+      "resumo": "A broca do Create só pode ser colocada na dimensão Mining, com limite de 50 por jogador.",
+      "tags": [
+        "Create",
+        "Itens banidos"
+      ]
+    },
+    {
+      "slug": "2026-01-24-lapides-pvp",
+      "titulo": "Lápides mais justas no PvP",
+      "data": "2026-01-24",
+      "tipo": "atualizacao",
+      "resumo": "Em mortes por PvP, a lápide fica travada por 17 minutos para o dono voltar.",
+      "tags": [
+        "PvP"
+      ]
+    },
+    {
+      "slug": "2026-01-17-loja-cash",
+      "titulo": "A Loja Cash chegou",
+      "data": "2026-01-17",
+      "tipo": "atualizacao",
+      "resumo": "Resgate VIPs e comandos temporários com Cash, a moeda que você ganha votando.",
+      "tags": [
+        "Cash",
+        "VIPs",
+        "Menu"
+      ]
+    },
+    {
+      "slug": "2026-01-15-limpeza-e-referencias",
+      "titulo": "Limpeza anti-lag, /phantom e sistema de referências",
+      "data": "2026-01-15",
+      "tipo": "atualizacao",
+      "resumo": "Limpeza automática a cada 10 minutos, /phantom para VIPs, /menu atualizado, referências e correio mais fácil.",
+      "tags": [
+        "Desempenho",
+        "VIPs",
+        "Menu",
+        "Correio"
+      ]
+    },
+    {
+      "slug": "2026-01-11-loja-do-servidor",
+      "titulo": "Loja do servidor aberta e novas regras de chunks",
+      "data": "2026-01-11",
+      "tipo": "atualizacao",
+      "resumo": "Andares de compra e venda na loja do servidor, lojas VIP, limite inicial de chunks, bônus dos VIPs e itens desbanidos.",
+      "tags": [
+        "Loja",
+        "Chunks",
+        "VIPs",
+        "Itens banidos"
+      ]
+    },
+    {
+      "slug": "2026-01-04-mob-masher",
+      "titulo": "Mob Masher corrigido",
+      "data": "2026-01-04",
+      "tipo": "atualizacao",
+      "resumo": "O Mob Masher voltou a matar os mobs.",
+      "tags": [
+        "Correção"
+      ]
+    },
+    {
+      "slug": "2026-01-03-kits-semanais-e-quarry",
+      "titulo": "Kits semanais e Quarries na dimensão Mining",
+      "data": "2026-01-03",
+      "tipo": "atualizacao",
+      "resumo": "Novos kits semanais para os VIPs, Quarries liberadas na dimensão Mining e a categoria de tickets no Discord.",
+      "tags": [
+        "Kits",
+        "Quarry",
+        "Discord"
+      ]
+    },
+    {
+      "slug": "2026-01-02-teleportes",
+      "titulo": "Correção nos teleportes",
+      "data": "2026-01-02",
+      "tipo": "atualizacao",
+      "resumo": "Cooldown dos teleportes corrigido e /back mais rápido.",
+      "tags": [
+        "Teleporte"
+      ]
+    },
+    {
+      "slug": "2026-01-01-loja-inaugurada",
+      "titulo": "A loja oficial está inaugurada",
+      "data": "2026-01-01",
+      "tipo": "atualizacao",
+      "resumo": "A loja do Refúgio abriu as portas, com uma badge gratuita de Beta-Tester e novas abas no Discord.",
+      "tags": [
+        "Loja",
+        "Discord"
+      ]
     }
   ]
 }

@@ -45,6 +45,7 @@ Abra `/rankup` para o resumo privado ou `/rankup painel` para a interface. Confi
 | `/afk` | Alternar o estado AFK manual. |
 | `/afktempo` | Consultar estatísticas de tempo AFK. |
 | `/rankings` | Ver as categorias de rankings. |
+| `/rankgeral` | Ver o Top 10 do Rank Geral do Refúgio (atualiza todo dia à 01h). |
 | `/rankings coins` | Ranking de Coins. |
 | `/rankings cash` | Ranking de Cash. |
 | `/rankings rankup` | Ranking de RankUp. |

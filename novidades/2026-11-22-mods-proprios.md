@@ -1,4 +1,4 @@
-Uma rodada de melhorias nos mods feitos para o Refúgio. Todas as mudanças já estão valendo no servidor.
+Uma rodada de melhorias nos mods feitos para o Refúgio. Todas as mudanças já estão valendo no servidor desde as 18h.
 
 ### 🐉 FonoDraconic 1.1.0
 

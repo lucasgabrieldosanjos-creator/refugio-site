@@ -16,7 +16,7 @@ Segure o item e use `/renomearitem <nome>` (ou `/itemname <nome>`) para dar um n
 
 Encontrou uma ilha com o cristal central intacto, mas sem o Guardião do Caos? A primeira luta volta sozinha: em modo sobrevivência, chegue a até 15 blocos do cristal central e o Guardião aparece, de graça.
 
-Já derrotou o Guardião daquela ilha? Use `/renascerdragao` perto do cristal central intacto e confirme a revanche, que custa 150.000 Coins. Os 14 cristais de combate reaparecem antes do Guardião.
+A ilha já foi saqueada? Use `/renascerdragao` a até **60 blocos** do centro original da ilha para restaurá-la por completo, mesmo que o Guardião já tenha sido derrotado, o Cristal do Caos coletado e parte da estrutura minerada. Custa 150.000 Coins e pede confirmação. Voltam o Cristal do Caos central (protegido até o Guardião ser derrotado), os 14 cristais de combate e o Guardião. Se alguma obstrução impedir a restauração, o valor é devolvido.
 
 ## Badge Wiki
 
@@ -41,7 +41,7 @@ Clique na badge [Wiki] de alguém no chat, ou use `/badgewiki <jogador>`, para v
 | `/feed` | Recuperar alimentação conforme as regras. **VIP Arconte, Ascendente ou superior.** |
 | `/renomearitem <nome>` | Dar um novo nome ao item da mão. **VIP Arconte, Ascendente ou superior.** |
 | `/itemname <nome>` | O mesmo que `/renomearitem`. **VIP Arconte, Ascendente ou superior.** |
-| `/renascerdragao` | Chamar a revanche do Guardião do Caos perto do cristal central intacto (custa 150.000 Coins e pede confirmação). |
+| `/renascerdragao` | Restaurar uma Ilha do Caos e o Guardião, a até 60 blocos do centro da ilha (custa 150.000 Coins e pede confirmação). |
 | `/badgewiki <jogador>` | Ver as páginas da Wiki escritas por um jogador. |
 | `/ext` | Apagar o fogo do seu personagem. |
 | `/fly [on/off]` | Alternar voo autorizado. **VIP Cientista, Arconte, Ascendente, ATM Major e Construtor.** |

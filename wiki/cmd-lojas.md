@@ -35,6 +35,7 @@ Consulte as chaves em `/crates` e as recompensas de uma caixa em `/crates previe
 |---|---|
 | `/lojas` ou `/shops` | Listar locais comerciais cadastrados. |
 | `/loja` | Abrir o menu de locais comerciais. |
+| `/gerente` | Gerenciar suas lojas de baú: compras, vendas e histórico. |
 | `/loja cadastrar <nome>` ou `/loja create <nome>` | Cadastrar seu local comercial. |
 | `/loja setspawn` | Definir o ponto de chegada da sua loja. |
 | `/loja abrir` ou `/loja open` | Abrir o cadastro para visita. |

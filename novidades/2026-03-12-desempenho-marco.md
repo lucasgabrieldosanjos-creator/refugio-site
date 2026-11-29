@@ -1,0 +1,5 @@
+- Melhor compatibilidade entre scoreboard, chat e Rank-up.
+- Ajustes nas chamadas entre AE, Advanced AE e Pipez.
+- Ajuste e nerf dos mob spawners.
+- **Crystal Staff** desbanido para uso em crafts.
+- Correção de mais dupes e bugs.

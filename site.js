@@ -1698,6 +1698,10 @@ function criarNovidades(){
 .nv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .nv-chip{font:600 12px/1 var(--corpo);color:var(--violeta-texto);background:#EFE9FF;border-radius:6px;padding:5px 8px}
 .nv-ler{display:inline-block;margin-top:14px;font:700 14px var(--corpo);color:var(--violeta-texto)}
+.nv-filtros{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px}
+.nv-mais-box{max-width:880px;padding:4px 0 0 142px}
+.nv-nota{max-width:880px;margin:28px 0 0;padding-left:142px;font-size:14px;color:var(--tinta-2)}
+@media (max-width:700px){.nv-mais-box,.nv-nota{padding-left:0}}
 .nv-vazio{padding:56px 24px;text-align:center;background:#fff;border:1px dashed var(--linha);border-radius:16px;color:var(--tinta-2);max-width:880px}
 .nv-post{max-width:760px}
 .nv-voltar{display:inline-block;margin-bottom:22px;font:600 15px var(--corpo);color:var(--violeta-texto);text-decoration:none}
@@ -1746,7 +1750,16 @@ function abrirNovidade(slug){
     const posts = J.posts;
     if(!slug){
       document.title = "Novidades · O Refúgio";
-      corpo.innerHTML = posts.length ? `<ol class="nv-lista">${posts.map(cartaoNovidade).join("")}</ol>` : '<div class="nv-vazio">Nenhuma novidade publicada ainda. Acompanhe também o canal de atualizações no Discord.</div>';
+      if(!posts.length){ corpo.innerHTML = '<div class="nv-vazio">Nenhuma novidade publicada ainda. Acompanhe também o canal de atualizações no Discord.</div>'; return; }
+      const tipos = Object.keys(NOV_TIPOS).filter(t=>posts.some(p=>(p.tipo || "atualizacao") === t));
+      corpo.innerHTML = `<div class="nv-filtros" role="group" aria-label="Filtrar novidades"><button type="button" class="fr-tag" data-nvt="" aria-pressed="true">Todas</button>${tipos.map(t=>`<button type="button" class="fr-tag" data-nvt="${t}" aria-pressed="false">${esc(NOV_TIPOS[t].nome)}</button>`).join("")}</div>
+        <ol class="nv-lista" id="nvLista"></ol><div class="nv-mais-box"><button type="button" class="btn btn-linha" id="nvMais">Carregar mais</button></div>
+        <p class="nv-nota">As novidades mais antigas mostram como o servidor era na época. Algumas regras e valores já mudaram desde então.</p>`;
+      let filtro = "", mostrando = 10;
+      const desenhar = ()=>{ const lista = posts.filter(p=>!filtro || (p.tipo || "atualizacao") === filtro); document.getElementById("nvLista").innerHTML = lista.slice(0, mostrando).map(cartaoNovidade).join(""); document.getElementById("nvMais").parentElement.hidden = lista.length <= mostrando; };
+      corpo.querySelectorAll("[data-nvt]").forEach(b=>b.addEventListener("click", ()=>{ filtro = b.dataset.nvt; mostrando = 10; corpo.querySelectorAll("[data-nvt]").forEach(x=>x.setAttribute("aria-pressed", String(x === b))); desenhar(); }));
+      document.getElementById("nvMais").addEventListener("click", ()=>{ mostrando += 10; desenhar(); });
+      desenhar();
       return;
     }
     const i = posts.findIndex(p=>p.slug === slug), p = posts[i];

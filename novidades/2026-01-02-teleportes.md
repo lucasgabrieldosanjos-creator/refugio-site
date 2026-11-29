@@ -1,0 +1,2 @@
+- Corrigido o tempo de cooldown dos teleportes.
+- O tempo do `/back` caiu para **10 segundos**.

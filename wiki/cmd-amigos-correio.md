@@ -17,6 +17,12 @@ Abra `/missoes`, escolha a categoria e o objetivo. Confira os requisitos e o est
 
 Se uma recompensa ficar pendente, não tente resgatar várias vezes: [abra um ticket no Discord](https://discord.gg/cM8F5sTetW) com o ID da missão e o seu nome real.
 
+## Mestres e Aprendizes
+
+Jogadores experientes podem ser mestres de quem está começando. Use `/mestres` para ver os mestres disponíveis e as vagas, e mandar um pedido, mesmo com eles offline. O pedido fica valendo por até 7 dias. Cada mestre acompanha até 2 aprendizes, e o progresso do aprendiz no rank-up dá Cash aos dois.
+
+Para ver o perfil de alguém (rank, VIP, guilda, badges, trajetória e mestre ou aprendizes), use `/perfil`.
+
 ## Indicações
 
 Antes de registrar uma referência, confirme quem indicou você e confira as regras exibidas. A referência pode ter limites de alteração e requisitos de tempo.
@@ -35,6 +41,8 @@ Antes de registrar uma referência, confirme quem indicou você e confira as reg
 | `/correio mensagem <jogador> [texto]` | Enviar apenas um recado. |
 | `/correio item <jogador> [texto]` | Preparar envio do item da mão. |
 | `/correio enviar <jogador> [texto]` ou `/correio send <jogador> [texto]` | Enviar texto ou preparar anexo da mão. |
+| `/mestres` | Ver os mestres disponíveis, as vagas e pedir para ser aprendiz. |
+| `/perfil [jogador]` | Ver o perfil de um jogador: rank, VIP, guilda, badges e mentoria. |
 | `/missoes` ou `/missions` | Abrir o navegador de missões. |
 | `/recompensas` ou `/rewards` | Abrir recompensas configuradas. |
 | `/referencia` ou `/ref` ou `/referrals` | Abrir o painel de indicações. |

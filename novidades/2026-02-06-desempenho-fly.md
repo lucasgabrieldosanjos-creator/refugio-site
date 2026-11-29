@@ -1,0 +1,3 @@
+- Corrigido o bug do **fly**: itens, poções e armaduras que dão voo voltaram a funcionar.
+- Corrigidos erros de pacotes e desconexões específicas. Se acontecer de novo, avise por ticket.
+- Atualizados os pacotes de dados do servidor, o TAB e o scoreboard.
