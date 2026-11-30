@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-11-30T17:46:23-03:00",
+  "atualizado": "2026-11-30T17:56:25-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
       "guilda": "IMPERIUM",
-      "valor": 2336
+      "valor": 2337
     },
     {
       "nome": "Evandrort",
@@ -49,7 +49,7 @@
     {
       "nome": "Rimuru_Tempest06",
       "guilda": "Singularity",
-      "valor": 530
+      "valor": 531
     }
   ],
   "pvp": [
@@ -148,7 +148,7 @@
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 1673
+      "valor": 1675
     },
     {
       "nome": "EzoReijy",
