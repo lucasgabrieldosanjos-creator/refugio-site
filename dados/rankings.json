@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T14:15:53-03:00",
+  "atualizado": "2026-11-30T14:25:54-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -131,6 +131,11 @@
       "valor": 3154
     },
     {
+      "nome": "Synx_0y",
+      "guilda": null,
+      "valor": 2950
+    },
+    {
       "nome": "Dandinter",
       "guilda": null,
       "valor": 2877
@@ -139,11 +144,6 @@
       "nome": "HaruFenix",
       "guilda": null,
       "valor": 2702
-    },
-    {
-      "nome": "Synx_0y",
-      "guilda": null,
-      "valor": 2654
     },
     {
       "nome": "Simbiotico",
