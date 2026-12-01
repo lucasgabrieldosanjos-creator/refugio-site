@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01T14:25:49-03:00",
+  "atualizado": "2026-12-01T14:35:50-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -49,7 +49,7 @@
     {
       "nome": "Rimuru_Tempest06",
       "guilda": "Singularity",
-      "valor": 539
+      "valor": 540
     }
   ],
   "pvp": [
@@ -148,7 +148,7 @@
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 1704
+      "valor": 1706
     },
     {
       "nome": "EzoReijy",
