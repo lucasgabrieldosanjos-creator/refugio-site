@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03T20:15:49-03:00",
+  "atualizado": "2026-12-03T20:25:49-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -37,13 +37,13 @@
       "valor": 757
     },
     {
-      "nome": "Guaresi",
-      "guilda": null,
+      "nome": "Rimuru_Tempest06",
+      "guilda": "Singularity",
       "valor": 570
     },
     {
-      "nome": "Rimuru_Tempest06",
-      "guilda": "Singularity",
+      "nome": "Guaresi",
+      "guilda": null,
       "valor": 570
     },
     {
