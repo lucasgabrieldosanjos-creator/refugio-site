@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05T01:49:42-03:00",
+  "atualizado": "2026-12-05T01:59:44-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -34,7 +34,7 @@
     {
       "nome": "XIII_Thanatos",
       "guilda": null,
-      "valor": 774
+      "valor": 775
     },
     {
       "nome": "Rimuru_Tempest06",
@@ -64,6 +64,11 @@
       "valor": 4
     },
     {
+      "nome": "AdvancedGames",
+      "guilda": null,
+      "valor": 3
+    },
+    {
       "nome": "JustSkyline",
       "guilda": null,
       "valor": 2
@@ -80,11 +85,6 @@
     },
     {
       "nome": "scp1471_0",
-      "guilda": null,
-      "valor": 2
-    },
-    {
-      "nome": "AdvancedGames",
       "guilda": null,
       "valor": 2
     },
