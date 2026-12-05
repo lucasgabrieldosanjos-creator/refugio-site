@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T23:36:13-03:00",
+  "atualizado": "2026-12-04T23:46:13-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -19,7 +19,7 @@
     {
       "nome": "Dux_queiroz",
       "guilda": "IMPERIUM",
-      "valor": 1475
+      "valor": 1476
     },
     {
       "nome": "ZecaPagodinBr",
@@ -148,12 +148,12 @@
     {
       "nome": "Zikys",
       "guilda": null,
-      "valor": 2595
+      "valor": 2717
     },
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 2438
+      "valor": 2450
     }
   ],
   "guildas": [
