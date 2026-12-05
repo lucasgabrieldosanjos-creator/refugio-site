@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T22:56:08-03:00",
+  "atualizado": "2026-12-04T23:06:10-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -148,12 +148,12 @@
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 2388
+      "valor": 2412
     },
     {
       "nome": "Zikys",
       "guilda": null,
-      "valor": 2187
+      "valor": 2350
     }
   ],
   "guildas": [
