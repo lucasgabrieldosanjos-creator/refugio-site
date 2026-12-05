@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T22:46:07-03:00",
+  "atualizado": "2026-12-04T22:56:08-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -24,7 +24,7 @@
     {
       "nome": "ZecaPagodinBr",
       "guilda": "Singularity",
-      "valor": 959
+      "valor": 960
     },
     {
       "nome": "lucasmarcelo65",
@@ -148,12 +148,12 @@
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 2381
+      "valor": 2388
     },
     {
       "nome": "Zikys",
       "guilda": null,
-      "valor": 1879
+      "valor": 2187
     }
   ],
   "guildas": [
