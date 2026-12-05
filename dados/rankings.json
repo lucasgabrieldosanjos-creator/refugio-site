@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T23:06:10-03:00",
+  "atualizado": "2026-12-04T23:16:11-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -39,7 +39,7 @@
     {
       "nome": "Rimuru_Tempest06",
       "guilda": "Singularity",
-      "valor": 583
+      "valor": 584
     },
     {
       "nome": "Guaresi",
@@ -146,14 +146,14 @@
       "valor": 2741
     },
     {
-      "nome": "Simbiotico",
-      "guilda": null,
-      "valor": 2412
-    },
-    {
       "nome": "Zikys",
       "guilda": null,
-      "valor": 2350
+      "valor": 2441
+    },
+    {
+      "nome": "Simbiotico",
+      "guilda": null,
+      "valor": 2415
     }
   ],
   "guildas": [
