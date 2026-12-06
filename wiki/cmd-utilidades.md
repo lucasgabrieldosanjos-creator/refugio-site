@@ -18,6 +18,12 @@ Encontrou uma ilha com o cristal central intacto, mas sem o Guardião do Caos? A
 
 A ilha já foi saqueada? Use `/renascerdragao` a até **60 blocos** do centro original da ilha para restaurá-la por completo, mesmo que o Guardião já tenha sido derrotado, o Cristal do Caos coletado e parte da estrutura minerada. Custa 150.000 Coins e pede confirmação. Voltam o Cristal do Caos central (protegido até o Guardião ser derrotado), os 14 cristais de combate e o Guardião. Se alguma obstrução impedir a restauração, o valor é devolvido.
 
+## Revanches de bosses
+
+Já derrotou um boss e quer lutar de novo? Vá até a arena original e use `/boss reset` para preparar a revanche. Funciona em 26 encontros, incluindo bosses de Cataclysm, Aether, Twilight Forest, Eternal Starlight, The Undergarden, Iron's Spells e Ars Nouveau.
+
+Cada encontro tem as próprias condições: alguns exigem uma derrota registrada ou o item usado no ritual original. Para a Ilha do Caos, o comando continua sendo `/renascerdragao`.
+
 ## Badge Wiki
 
 Clique na badge [Wiki] de alguém no chat, ou use `/badgewiki <jogador>`, para ver as páginas da Wiki que essa pessoa escreveu.
@@ -41,6 +47,7 @@ Clique na badge [Wiki] de alguém no chat, ou use `/badgewiki <jogador>`, para v
 | `/feed` | Recuperar alimentação conforme as regras. **VIP Arconte, Ascendente ou superior.** |
 | `/renomearitem <nome>` | Dar um novo nome ao item da mão. **VIP Arconte, Ascendente ou superior.** |
 | `/itemname <nome>` | O mesmo que `/renomearitem`. **VIP Arconte, Ascendente ou superior.** |
+| `/boss reset` | Preparar a revanche de um boss compatível, na arena original. |
 | `/renascerdragao` | Restaurar uma Ilha do Caos e o Guardião, a até 60 blocos do centro da ilha (custa 150.000 Coins e pede confirmação). |
 | `/badgewiki <jogador>` | Ver as páginas da Wiki escritas por um jogador. |
 | `/ext` | Apagar o fogo do seu personagem. |

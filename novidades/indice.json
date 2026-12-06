@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "slug": "2026-12-06-drop-comunitario-banco-bosses",
+      "titulo": "Drop comunitário, Banco do gerente e revanches de bosses",
+      "data": "2026-12-06",
+      "tipo": "atualizacao",
+      "resumo": "Chaves e Cash para todo mundo online, um banco para os lojistas sacarem as vendas, /boss reset em 26 encontros e o Evento de Magia.",
+      "tags": [
+        "FonoSuite Core 1.73",
+        "FonoVote 2.2",
+        "FonoShop 1.12",
+        "FonoBosses 2.1",
+        "Evento de Magia"
+      ]
+    },
+    {
       "slug": "2026-11-28-mestres-e-aprendizes",
       "titulo": "Mestres e Aprendizes, /perfil e salários acumulativos",
       "data": "2026-11-28",

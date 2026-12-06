@@ -24,6 +24,15 @@ Com **6 votos** em sites diferentes você completa a meta do dia e soma **5 de C
 > [!DICA]
 > No seu **primeiro voto**, você ainda ganha um bônus de boas-vindas.
 
+## Recompensas para todo mundo online
+
+Além do prêmio de cada voto, existem duas recompensas coletivas:
+
+- **Meta de votos:** a cada **20 votos** confirmados no dia (somando todos os jogadores), cada jogador online recebe **duas chaves de crates** diferentes e **5, 10 ou 15 de Cash**. A barra roxa mostra quantos votos faltam para a próxima meta.
+- **Drop comunitário:** com **10 ou mais jogadores online**, cada um recebe **uma chave de crate a cada 30 minutos**, inclusive quem está AFK. Se o servidor ficar abaixo de 10 jogadores, o cronômetro pausa e continua de onde parou. A barra amarela mostra o andamento.
+
+Para receber, é só estar online na hora da entrega. Cada voto ajuda a liberar recompensas para todo mundo!
+
 ## Recebendo as recompensas
 
 1. Vote nos sites com o seu nick.

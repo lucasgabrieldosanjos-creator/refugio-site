@@ -23,6 +23,10 @@ Segure o item de referência, aponte para o inventário correto e use `/qs creat
 
 Quer saber se alguém vende ou compra um item? Use `/procuraritem <item>`. Enquanto digita o nome, aperte **TAB** para ver sugestões de itens do Minecraft e dos mods. As sugestões aparecem mesmo para itens que ainda não têm nenhuma oferta.
 
+### Banco do gerente
+
+Use `/gerente` e clique na **barra de ouro** para abrir o Banco. O valor líquido das vendas fica guardado lá, e você saca quando quiser. O Banco também mostra o Top 10 de itens mais vendidos, o histórico recente e o detalhe das vendas de cada saque.
+
 ### Vender fluidos
 
 Abra `/fluidos` e escolha o modo. Use recipientes aceitos pelo sistema. O modo múltiplo é benefício VIP, e o VIP também aumenta o bônus de venda. Confira a oferta antes de confirmar.
@@ -35,7 +39,7 @@ Consulte as chaves em `/crates` e as recompensas de uma caixa em `/crates previe
 |---|---|
 | `/lojas` ou `/shops` | Listar locais comerciais cadastrados. |
 | `/loja` | Abrir o menu de locais comerciais. |
-| `/gerente` | Gerenciar suas lojas de baú: compras, vendas e histórico. |
+| `/gerente` | Gerenciar suas lojas de baú: compras, vendas, histórico e o Banco (saque das vendas). |
 | `/loja cadastrar <nome>` ou `/loja create <nome>` | Cadastrar seu local comercial. |
 | `/loja setspawn` | Definir o ponto de chegada da sua loja. |
 | `/loja abrir` ou `/loja open` | Abrir o cadastro para visita. |

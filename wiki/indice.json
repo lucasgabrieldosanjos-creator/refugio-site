@@ -56,7 +56,7 @@
       "categoria": "comeco",
       "cor": "#F2B01E",
       "icone": "itens/ticket.png",
-      "atualizado": "2026-11-07"
+      "atualizado": "2026-12-06"
     },
     {
       "slug": "primeiros-passos",
@@ -167,7 +167,7 @@
       "categoria": "comandos",
       "cor": "#18B5AF",
       "icone": "itens/ticket.png",
-      "atualizado": "2026-11-29"
+      "atualizado": "2026-12-06"
     },
     {
       "slug": "cmd-lojas",
@@ -176,7 +176,7 @@
       "categoria": "comandos",
       "cor": "#7B52E6",
       "icone": "itens/x_cash.png",
-      "atualizado": "2026-11-29"
+      "atualizado": "2026-12-06"
     },
     {
       "slug": "cmd-guildas",
@@ -194,7 +194,7 @@
       "categoria": "comandos",
       "cor": "#4F4870",
       "icone": "itens/picareta.png",
-      "atualizado": "2026-11-29"
+      "atualizado": "2026-12-06"
     },
     {
       "slug": "economia",
