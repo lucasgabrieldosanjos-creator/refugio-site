@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T08:15:17-03:00",
+  "atualizado": "2026-12-07T08:25:19-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -111,14 +111,14 @@
       "valor": 21869
     },
     {
+      "nome": "Zikys",
+      "guilda": null,
+      "valor": 6471
+    },
+    {
       "nome": "DARKhammer96",
       "guilda": null,
       "valor": 6463
-    },
-    {
-      "nome": "Zikys",
-      "guilda": null,
-      "valor": 5989
     },
     {
       "nome": "Saitinnn",
