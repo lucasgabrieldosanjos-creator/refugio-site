@@ -23,6 +23,8 @@ Jogadores experientes podem ser mestres de quem está começando. Use `/mestres`
 
 É mestre e não quer receber pedidos agora? Use `/mestre disponibilidade off` para sair da lista do `/mestres`, e `/mestre disponibilidade on` para voltar (quando tiver vagas). A escolha fica salva, e os vínculos e convites diretos continuam funcionando.
 
+O passo a passo completo está em [Mestres e Aprendizes](#wiki/mestres-aprendizes).
+
 Para ver o perfil de alguém (rank, VIP, guilda, badges, trajetória e mestre ou aprendizes), use `/perfil`.
 
 ## Indicações
@@ -44,6 +46,14 @@ Antes de registrar uma referência, confirme quem indicou você e confira as reg
 | `/correio item <jogador> [texto]` | Preparar envio do item da mão. |
 | `/correio enviar <jogador> [texto]` ou `/correio send <jogador> [texto]` | Enviar texto ou preparar anexo da mão. |
 | `/mestres` | Ver os mestres disponíveis, as vagas e pedir para ser aprendiz. |
+| `/mestre pedir <nick>` | Pedir para ser aprendiz do jogador. |
+| `/mestre convidar <nick>` | Convidar o jogador para ser seu aprendiz. |
+| `/mestre pendencias` | Ver os pedidos e convites pendentes. |
+| `/mestre aceitar <nick>` | Aceitar um pedido ou convite. |
+| `/mestre recusar <nick>` | Recusar um pedido ou convite. |
+| `/mestre info` | Ver seus vínculos ativos. |
+| `/mestre ranking` | Ver a classificação por aprendizes formados. |
+| `/mestre sair` | Iniciar o encerramento de um vínculo (confirme com `/mestre sair confirmar` em até 30 segundos). |
 | `/mestre disponibilidade off` | Sair da lista de mestres disponíveis. |
 | `/mestre disponibilidade on` | Voltar para a lista de mestres disponíveis. |
 | `/perfil [jogador]` | Ver o perfil de um jogador: rank, VIP, guilda, badges e mentoria. |

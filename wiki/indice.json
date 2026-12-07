@@ -167,7 +167,7 @@
       "categoria": "comandos",
       "cor": "#18B5AF",
       "icone": "itens/ticket.png",
-      "atualizado": "2026-12-06"
+      "atualizado": "2026-12-07"
     },
     {
       "slug": "cmd-lojas",
@@ -204,6 +204,16 @@
       "cor": "#F2B01E",
       "icone": "itens/moeda.png",
       "atualizado": "2026-11-26"
+    },
+    {
+      "slug": "mestres-aprendizes",
+      "titulo": "Mestres e Aprendizes",
+      "resumo": "Peça um mestre, forme aprendizes e ganhem Cash juntos no Rank-up",
+      "categoria": "servidor",
+      "cor": "#7B52E6",
+      "icone": "itens/mestre.png",
+      "atualizado": "2026-12-07",
+      "destaque": true
     },
     {
       "slug": "mekanism",
