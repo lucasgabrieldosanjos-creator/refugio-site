@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T17:56:05-03:00",
+  "atualizado": "2026-12-07T18:17:57-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -172,5 +172,6 @@
       "membros": 1,
       "nivel": 1
     }
-  ]
+  ],
+  "mestres": []
 }
