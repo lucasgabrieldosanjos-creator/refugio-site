@@ -38,8 +38,9 @@ Não quer receber pedidos agora? Use `/mestre disponibilidade off` para sair da 
 ## Regras da mentoria
 
 > [!IMPORTANTE]
-> O mestre ensina, mas **não pode bancar** o Rank-up do aprendiz. O servidor acompanha as transferências de itens entre os dois, e passar recursos do Rank-up é contra as regras, assim como doar itens de graça.
+> O mestre ensina, mas **não pode bancar** o Rank-up do aprendiz. O mestre pode passar **até 5 unidades de itens monitorados a cada 7 dias** para o aprendiz. Acima disso, a transferência é registrada e analisada pela equipe.
 
+- Os itens monitorados são os recursos do Rank-up. O servidor acompanha as passagens entre o mestre e o aprendiz pelo chão, por baús e pelo correio.
 - O sistema tem prevenção de abusos e acompanha as atividades do par.
 - Abusos podem cancelar as recompensas e ser punidos conforme as [regras](#regras).
 - O jeito certo de ajudar é ensinar: mostrar receitas, explicar mods, ajudar a planejar a base e jogar junto, como em bosses e explorações.
