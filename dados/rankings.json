@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T18:45:25-03:00",
+  "atualizado": "2026-12-12T18:55:26-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -136,14 +136,14 @@
       "valor": 3415
     },
     {
+      "nome": "Ighdrasil",
+      "guilda": null,
+      "valor": 3208
+    },
+    {
       "nome": "JustSkyline",
       "guilda": null,
       "valor": 3154
-    },
-    {
-      "nome": "Ighdrasil",
-      "guilda": null,
-      "valor": 3145
     },
     {
       "nome": "Dandinter",
