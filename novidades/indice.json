@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "slug": "2026-12-15-atm10-8-7",
+      "titulo": "ATM10 8.7",
+      "data": "2026-12-15",
+      "tipo": "atualizacao",
+      "resumo": "Mais de 90 mods atualizados, o Environmental Tech, automação dos processos do Ars Nouveau e a versão 8.7 obrigatória.",
+      "tags": [
+        "Modpack 8.7",
+        "Environmental Tech",
+        "Ars Nouveau",
+        "NeoForge 21.1.268"
+      ]
+    },
+    {
       "slug": "2026-12-06-drop-comunitario-banco-bosses",
       "titulo": "Drop comunitário, Banco do gerente e revanches de bosses",
       "data": "2026-12-06",
