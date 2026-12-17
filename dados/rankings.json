@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T15:35:19-03:00",
+  "atualizado": "2026-12-17T15:45:20-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -146,14 +146,14 @@
       "valor": 3154
     },
     {
+      "nome": "HaruFenix",
+      "guilda": null,
+      "valor": 2892
+    },
+    {
       "nome": "Dandinter",
       "guilda": null,
       "valor": 2877
-    },
-    {
-      "nome": "HaruFenix",
-      "guilda": null,
-      "valor": 2868
     }
   ],
   "guildas": [
