@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T18:45:57-03:00",
+  "atualizado": "2026-12-19T18:55:58-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -28,7 +28,7 @@
     },
     {
       "nome": "lucasmarcelo65",
-      "guilda": "CANECA .-.",
+      "guilda": null,
       "valor": 891
     },
     {
@@ -165,11 +165,6 @@
     {
       "nome": "Singularity",
       "membros": 2,
-      "nivel": 1
-    },
-    {
-      "nome": "CANECA .-.",
-      "membros": 1,
       "nivel": 1
     }
   ],
