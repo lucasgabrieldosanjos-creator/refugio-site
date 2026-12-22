@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-12-22T09:16:03-03:00",
+  "atualizado": "2026-12-22T09:26:04-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
       "guilda": "IMPERIUM",
-      "valor": 2659
+      "valor": 2660
     },
     {
       "nome": "Evandrort",
@@ -141,14 +141,14 @@
       "valor": 3415
     },
     {
+      "nome": "Simbiotico",
+      "guilda": null,
+      "valor": 3157
+    },
+    {
       "nome": "JustSkyline",
       "guilda": null,
       "valor": 3154
-    },
-    {
-      "nome": "Simbiotico",
-      "guilda": null,
-      "valor": 3144
     },
     {
       "nome": "HaruFenix",
