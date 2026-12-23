@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T18:35:40-03:00",
+  "atualizado": "2026-12-23T18:45:41-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -131,14 +131,14 @@
       "valor": 3724
     },
     {
+      "nome": "Simbiotico",
+      "guilda": null,
+      "valor": 3565
+    },
+    {
       "nome": "Ighdrasil",
       "guilda": null,
       "valor": 3485
-    },
-    {
-      "nome": "Simbiotico",
-      "guilda": null,
-      "valor": 3451
     },
     {
       "nome": "Synx_0y",
