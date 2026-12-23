@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T14:35:41-03:00",
+  "atualizado": "2026-12-23T14:45:41-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -9,7 +9,7 @@
     {
       "nome": "Evandrort",
       "guilda": null,
-      "valor": 2237
+      "valor": 2238
     },
     {
       "nome": "Dux_queiroz",
@@ -136,14 +136,14 @@
       "valor": 3485
     },
     {
+      "nome": "Simbiotico",
+      "guilda": null,
+      "valor": 3425
+    },
+    {
       "nome": "Synx_0y",
       "guilda": null,
       "valor": 3415
-    },
-    {
-      "nome": "Simbiotico",
-      "guilda": null,
-      "valor": 3403
     },
     {
       "nome": "JustSkyline",
