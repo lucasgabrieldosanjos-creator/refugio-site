@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-12-25T02:47:05-03:00",
+  "atualizado": "2026-12-25T03:07:08-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
       "guilda": "IMPERIUM",
-      "valor": 2716
+      "valor": 2717
     },
     {
       "nome": "Evandrort",
@@ -126,14 +126,14 @@
       "valor": 4506
     },
     {
+      "nome": "Simbiotico",
+      "guilda": null,
+      "valor": 3731
+    },
+    {
       "nome": "ZecaPagodinBr",
       "guilda": "Singularity",
       "valor": 3724
-    },
-    {
-      "nome": "Simbiotico",
-      "guilda": null,
-      "valor": 3653
     },
     {
       "nome": "Ighdrasil",
