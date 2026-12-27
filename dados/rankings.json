@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-26T21:36:33-03:00",
+  "atualizado": "2026-12-26T21:56:36-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
@@ -128,7 +128,7 @@
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 3843
+      "valor": 3847
     },
     {
       "nome": "ZecaPagodinBr",
@@ -153,7 +153,7 @@
     {
       "nome": "HaruFenix",
       "guilda": null,
-      "valor": 3025
+      "valor": 3046
     }
   ],
   "guildas": [
