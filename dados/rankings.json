@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-12-27T18:56:10-03:00",
+  "atualizado": "2026-12-27T19:56:17-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
       "guilda": "IMPERIUM",
-      "valor": 2764
+      "valor": 2765
     },
     {
       "nome": "Evandrort",
@@ -128,7 +128,7 @@
     {
       "nome": "Simbiotico",
       "guilda": null,
-      "valor": 3849
+      "valor": 3853
     },
     {
       "nome": "ZecaPagodinBr",
