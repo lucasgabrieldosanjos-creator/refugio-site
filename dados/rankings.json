@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-12-26T22:06:37-03:00",
+  "atualizado": "2026-12-26T22:16:38-03:00",
   "tempo": [
     {
       "nome": "Bismuut",
       "guilda": "IMPERIUM",
-      "valor": 2749
+      "valor": 2750
     },
     {
       "nome": "Evandrort",
@@ -153,7 +153,7 @@
     {
       "nome": "HaruFenix",
       "guilda": null,
-      "valor": 3136
+      "valor": 3144
     }
   ],
   "guildas": [
